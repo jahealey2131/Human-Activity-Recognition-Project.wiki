@@ -1,9 +1,10 @@
 #Human-Activity-Recognition-Project
 
 ##Introduction
-This project is an analysis of data generously supplied by Ugulino, Carador, Vega, Velloso, Milidiu, and Fuks under the Creative Commons license (CC BY-SA).[1].  The data, available at http://groupware.les.inf.puc-rio.br/har describes 
+This project is an analysis of data generously supplied by Ugulino, Carador, Vega, Velloso, Milidiu, and Fuks under the Creative Commons license (CC BY-SA).[1].  The data, available at http://groupware.les.inf.puc-rio.br/har is taken from sensors during a series of Weight Lifting Exercises.  The dataset was collected to investigate "how well" a weight lifting exercise was being performed by the wearer and consists of data from  six young health participants were asked to perform one set of 10 repetitions of the Unilateral Dumbbell Biceps Curl in five different fashions: exactly according to the specification (Class A), throwing the elbows to the front (Class B), lifting the dumbbell only halfway (Class C), lowering the dumbbell only halfway (Class D) and throwing the hips to the front (Class E).[1]  Sensors were placed as described in the diagram below.  For more information see http://groupware.les.inf.puc-rio.br/har#ixzz3ovqv1S8E
 
 ![sensor placements](http://groupware.les.inf.puc-rio.br/static/WLE/on-body-sensing-schema.png)
+
 
 
 ##References
