@@ -6,6 +6,13 @@ This project is an analysis of data generously supplied by Ugulino, Carador, Veg
 ![sensor placements](http://groupware.les.inf.puc-rio.br/static/WLE/on-body-sensing-schema.png)
 
 
+##Data Exploration
+From the description, I assumed that the data would consist of various time series from which we would extract features.   I had also initially assumed that the test data would be time series.  What I found was that the training data was a mix of time series data and what looked like features extracted from successive time windows.  The testing data, however seemed to be just single points in a time series.  
+
+Initially I had thought to characterize the time series with features, and initially broke the data down by user and class, however, given that the test data was only a single point, and could not be analyzed with summary features, this did not make sense. 
+
+##Feature Evaluation
+Looking at the test set, I noted that features 12-36,50-59,69-83, 87-112 and 125-150 were all NA and would not be useful for discrimination, immediately eliminating 97 of the possible 159 features.  Of these, one was a date feature, that was redundant with the timestamp.  
 
 ##References
 
