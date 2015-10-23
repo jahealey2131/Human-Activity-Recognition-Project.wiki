@@ -11,7 +11,7 @@ From the description, I assumed that the data would consist of various time seri
 
 Initially I had thought to characterize the time series with features, and initially broke the data down by user and class, however, given that the test data was only a single point, and could not be analyzed with summary features, this did not make sense. 
 
-
+![Accelerometer Data](https://github.com/jahealey2131/Human-Activity-Recognition-Project/blob/master/Arm%20Acceleration.png)
 
 ##Feature Evaluation
 Looking at the test set, I noted that features 12-36,50-59,69-83, 87-112 and 125-150 were all NA and would not be useful for discrimination, immediately eliminating 97 of the possible 159 features.  Of these, one was a date feature, that was redundant with the timestamp.  
